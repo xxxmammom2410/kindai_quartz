@@ -1,0 +1,29 @@
+{
+	"nodes":[
+		{"id":"4a2823d53861eb59","x":-140,"y":70,"width":250,"height":60,"type":"text","text":"ガイド資格"},
+		{"id":"903df721cc738a44","x":-140,"y":-20,"width":250,"height":60,"type":"text","text":"金沢検定(準じる知識)"},
+		{"id":"7739fc9e3a3008a0","x":207,"y":40,"width":250,"height":60,"type":"text","text":"ガイド"},
+		{"id":"325a9891b5708bb1","x":540,"y":40,"width":250,"height":60,"type":"text","text":"ガイドボランティア"},
+		{"id":"a901def78e1a56ba","x":840,"y":40,"width":250,"height":60,"type":"text","text":"https://kggn.jp/join/"},
+		{"id":"406569a73ad55e71","x":540,"y":-80,"width":250,"height":60,"type":"text","text":"ガイド事業"},
+		{"id":"a5cce237453a418f","x":-140,"y":410,"width":250,"height":60,"type":"text","text":"日本語教師"},
+		{"id":"c4bb191f31e40a60","x":207,"y":460,"width":250,"height":60,"type":"text","text":"子ども向け日本語教師"},
+		{"id":"aa4cd1f808b4e1a7","x":840,"y":220,"width":250,"height":60,"type":"text","text":"外国人子育て応援通訳ボランティア"},
+		{"id":"9f01c287688bdc3c","x":540,"y":220,"width":250,"height":60,"type":"text","text":"金沢国際交流財団"},
+		{"id":"1e56b719dceedd59","x":-140,"y":220,"width":250,"height":60,"type":"text","text":"通訳"},
+		{"id":"3ba9eb540d39ab24","x":540,"y":380,"width":250,"height":60,"type":"text","text":"日本語教師資格"},
+		{"id":"0cc1b45e04d092ea","x":840,"y":380,"width":250,"height":60,"type":"text","text":"日本語教師アルバイト"}
+	],
+	"edges":[
+		{"id":"93c5aec8271b7aef","fromNode":"4a2823d53861eb59","fromSide":"right","toNode":"7739fc9e3a3008a0","toSide":"left"},
+		{"id":"fc207729e1332fd3","fromNode":"a5cce237453a418f","fromSide":"right","toNode":"c4bb191f31e40a60","toSide":"left"},
+		{"id":"a10408db071ad9bf","fromNode":"903df721cc738a44","fromSide":"right","toNode":"7739fc9e3a3008a0","toSide":"left"},
+		{"id":"e53b03fc7ff36c39","fromNode":"7739fc9e3a3008a0","fromSide":"right","toNode":"325a9891b5708bb1","toSide":"left"},
+		{"id":"e23209f7dc151f25","fromNode":"325a9891b5708bb1","fromSide":"right","toNode":"a901def78e1a56ba","toSide":"left"},
+		{"id":"fdb384732ada92c7","fromNode":"7739fc9e3a3008a0","fromSide":"right","toNode":"406569a73ad55e71","toSide":"left"},
+		{"id":"4f01f560c58d4143","fromNode":"9f01c287688bdc3c","fromSide":"right","toNode":"aa4cd1f808b4e1a7","toSide":"left"},
+		{"id":"c01832952a035cbb","fromNode":"1e56b719dceedd59","fromSide":"right","toNode":"9f01c287688bdc3c","toSide":"left"},
+		{"id":"7f5c1cc542948654","fromNode":"a5cce237453a418f","fromSide":"right","toNode":"3ba9eb540d39ab24","toSide":"left"},
+		{"id":"19fc1c5d7a83345a","fromNode":"3ba9eb540d39ab24","fromSide":"right","toNode":"0cc1b45e04d092ea","toSide":"left"}
+	]
+}
